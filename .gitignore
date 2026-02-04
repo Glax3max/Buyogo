@@ -1,0 +1,16 @@
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+.idea
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+data/
+*.db
